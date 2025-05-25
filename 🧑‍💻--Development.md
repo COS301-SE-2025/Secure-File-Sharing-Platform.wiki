@@ -16,5 +16,5 @@ We follow the Git Flow branching model.
 ### 4. feature
 * **Naming format**:feature/<component>/<branch_name>
 
-#### 5. hotfix
+### 5. hotfix
 **Naming format**:hotfix/<component>/<branch_name>
