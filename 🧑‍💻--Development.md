@@ -1,20 +1,20 @@
-## Git Workflow
+# Git Workflow
 
 We follow the Git Flow branching model.
 
-## Branch Types & Naming Strategy
+# Branch Types & Naming Strategy
 
-#### main
-**Naming format**:main
+### 1. main
+* **Naming format**:main
 
-#### dev
-**Naming format:** dev
+### 2. dev
+* **Naming format:** dev
 
-#### component
-**Naming format:** <component>
+### 3. component
+* **Naming format:** <component>
 
-#### feature
-**Naming format**:feature/<component>/<branch_name>
+### 4. feature
+* **Naming format**:feature/<component>/<branch_name>
 
 #### hotfix
 **Naming format**:hotfix/<component>/<branch_name>
