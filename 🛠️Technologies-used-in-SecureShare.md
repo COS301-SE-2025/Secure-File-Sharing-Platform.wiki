@@ -1,0 +1,3 @@
+SecureShare is a modern, privacy-focused web application for end-to-end encrypted file sharing. The following technologies
+
+1. 
