@@ -1,6 +1,14 @@
-SecureShare is a modern, privacy-focused web application for end-to-end encrypted file sharing. The following technologies
+# SecureShare Overview
+SecureShare is a modern, privacy-focused web application designed for secure, end-to-end encrypted file sharing.
 
-* Next.js
-* React
-* Tailwind
-* Cypress
+## Technologies Used
+### Development Technologies
+*Next.js – Server-side rendering and React framework
+*React – Frontend UI library
+*Tailwind CSS – Utility-first CSS framework for styling
+*Express.js – Backend API framework
+
+### Testing Technologies
+*Cypress – End-to-end testing
+*Jest – Unit and integration testing for frontend/backend
+*Testify – Go testing toolkit for backend services
