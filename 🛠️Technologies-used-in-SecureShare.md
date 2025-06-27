@@ -12,3 +12,7 @@ SecureShare is a modern, privacy-focused web application designed for secure, en
 * Cypress – End-to-end testing
 * Jest – Unit and integration testing for frontend/backend
 * Testify – Go testing toolkit for backend services
+
+## Databases
+* Postgres
+* Supabase
