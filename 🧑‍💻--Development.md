@@ -18,3 +18,6 @@ We follow the Git Flow branching model.
 
 ### 5. hotfix
 **Naming format**:hotfix/<component>/<branch_name>
+
+
+For more information, please make reference to our [Coding Standard Document](https://drive.google.com/file/d/1SLliUyedFGzzpxhuArakR_RDJmqLDPMw/view?usp=sharing)
