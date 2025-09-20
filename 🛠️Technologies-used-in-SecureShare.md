@@ -7,6 +7,7 @@ SecureShare is a modern, privacy-focused web application designed for secure, en
 * React – Frontend UI library
 * Tailwind CSS – Utility-first CSS framework for styling
 * Express.js – Backend API framework
+* Electron - Desktop application
 
 ### Testing Technologies
 * Cypress – End-to-end testing
